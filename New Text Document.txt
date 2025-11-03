@@ -1,0 +1,18 @@
+🌍 Trends shift at lightning speed, and context often gets lost in the noise.
+I decided to create a tool that puts everything in one place — showing what’s trending right now, how interest is evolving, and which news stories add context.
+
+📊 Problem
+Trends change rapidly, and there’s no convenient way to see in one place:
+🔹 what people are talking about right now
+🔹 how interest evolves over time
+🔹 which news stories provide context
+
+💡 Solution
+I built a full-stack real-time dashboard:
+Backend (Python + Flask) — integration with Google Trends (RSS & API), Google News parsing, caching & fallback mechanisms.
+Frontend (React + Vite + Recharts) — responsive UI, top trends, interest-over-time chart, latest news.
+
+✅ Result
+The dashboard lets you pick a country, view top queries, see interest dynamics, and read relevant news.
+Data updates in real time.
+Useful for marketing, analytics, and content ideation.
